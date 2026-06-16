@@ -1,0 +1,24 @@
+Exploratory Data Analysis Report
+
+Dataset:
+Titanic Dataset
+
+Key Insights:
+
+1. Female passengers had higher survival rates.
+2. First-class passengers survived more often.
+3. Age had a weak relationship with survival.
+4. Fare showed moderate correlation with survival.
+5. The dataset contains missing values mainly in Age and Cabin columns.
+
+Visualizations Generated:
+
+- Age Distribution Histogram
+- Survival Count Plot
+- Gender Distribution Plot
+- Age vs Survival Box Plot
+- Correlation Heatmap
+
+Conclusion:
+
+Passenger class and gender were important factors influencing survival. Age had comparatively less impact.
